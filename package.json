@@ -1,0 +1,25 @@
+{
+  "name": "ai-assistant-api",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vuonghalyn/ai-assistant-api.git"
+  },
+  "keywords": [],
+  "author": "Hang Vuong",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/vuonghalyn/ai-assistant-api/issues"
+  },
+  "homepage": "https://github.com/vuonghalyn/ai-assistant-api#readme",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.105.4",
+    "cors": "^2.8.6"
+  }
+}
